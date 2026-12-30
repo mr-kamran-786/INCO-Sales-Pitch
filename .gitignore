@@ -1,0 +1,22 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets and local settings
+.env*
+!.env.example
+.vercel/
+*.pem
+
+# Real lists never belong here
+*.xlsx
+*.xls
+*.csv
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+npm-debug.log*
